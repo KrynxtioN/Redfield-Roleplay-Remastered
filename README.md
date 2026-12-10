@@ -309,8 +309,8 @@ A collection of screenshots showcasing the gamemode's interfaces, environments a
 |---|---:|
 | Lua Files | 293 |
 | Additional Files | 325 |
-| Functions | 1,734 |
-| Lines | 29,357 |
-| Characters | 1,250,938 |
-| Comment Lines | 1,548 |
-| Comment Characters | 38,228 |
+| Functions | 1734 |
+| Lines | 29357 |
+| Characters | 1250938 |
+| Comment Lines | 1548 |
+| Comment Characters | 38228 |
