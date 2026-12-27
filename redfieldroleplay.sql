@@ -4248,13 +4248,6 @@ CREATE TABLE `waffenbox` (
   `Slot3Ammo` int NOT NULL DEFAULT '0'
 ) ENGINE=InnoDB DEFAULT CHARSET=latin1;
 
---
--- Dumping data for table `waffenbox`
---
-
-INSERT INTO `waffenbox` (`ID`, `Username`, `Slot1Gun`, `Slot1Ammo`, `Slot2Gun`, `Slot2Ammo`, `Slot3Gun`, `Slot3Ammo`) VALUES
-(1, 'BEMYDRE4M', 1337, 0, 1337, 0, 1337, 0);
-
 -- --------------------------------------------------------
 
 --
