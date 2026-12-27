@@ -4477,8 +4477,8 @@ Shooterarena = {state = false, veh = {}, dim = 999,
 
 Intro = {id = 0, text = nil,
 	["Texte"] = {
-		{"A BEMYDRE4M Development Production.","",3000},
-		{"Developed by KrynxtioN","",3000},
+		{"KrynxtioN Studios presents","",3000},
+		{"a unique roleplay experience","",3000},
 		{"Redfield Roleplay","",3000},
 		{"v.6.2.1","",6000},},
 	["Kamera"] = {
