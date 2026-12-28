@@ -1,17 +1,123 @@
-# Redfield Roleplay Remastered
+<a name="top"></a>
 
-**A persistent roleplay gamemode for Multi Theft Auto: San Andreas (MTA:SA).**
+<div align="center">
 
-Choose from 12 jobs, run a company, or join a faction competing for control of factories. Spend your earnings on a home, tune your vehicles, and trade with other players on the marketplace.
+# 🌴 Redfield Roleplay Remastered
 
-[Watch gameplay on YouTube](https://youtu.be/PZLQRtp3rf8) · [Installation](#installation) · [Features](#features) · [Screenshots](#screenshots) · [Project statistics](#project-statistics)
+**A roleplay gamemode for Multi Theft Auto: San Andreas**
 
-<p align="center">
-  <img src="Screenshots/Screenshot_%201.png" width="48%" alt="Redfield Roleplay Remastered screenshot 1">
-  <img src="Screenshots/Screenshot_%202.png" width="48%" alt="Redfield Roleplay Remastered screenshot 2">
-</p>
+[🎬 Watch gameplay](https://youtu.be/PZLQRtp3rf8)　·　[✨ Features](#gameplay)　·　[📸 Screenshots](#gallery)　·　[⚙️ Installation](#setup)
 
-## Installation
+</div>
+
+## 🌇 Welcome back to San Andreas
+
+Your first paycheck might come from delivering pizzas. A few shifts later, you’re picking out a paint job for your first car and handing a friend the spare key.
+
+Where the night takes you is up to you. Go on patrol, get a crew together for a bank job, or grab a fishing rod and head for the coast.
+
+> 🐾 **One more thing.** If you’re heading into the woods, keep an eye out for Bigfoot.
+
+---
+
+<a name="gameplay"></a>
+
+## ✨ Features
+
+### 🏁 Make a name for yourself
+
+Earn XP, level up, and work toward prestige. Complete quests, unlock achievements, and see how you rank on the leaderboards. Collectible cards and hidden objects give you a reason to explore beyond your usual route.
+
+Your account saves your progress between sessions. Register once and sign in to pick up where you left off.
+
+### 💼 Earn your first paycheck
+
+Choose from **12 jobs**, check your earnings on payday, and trade with other players on the marketplace. Visit a bank or ATM to manage your money, or try your luck in the lottery.
+
+| Field | Jobs |
+| --- | --- |
+| Transport and delivery | Bus driver, taxi driver, pilot, pizza delivery driver, postal worker |
+| Sanitation and recycling | Garbage collector, ocean cleaner, scrapyard worker |
+| Agriculture and forestry | Farmer, lumberjack |
+| Exploration and sports | Cave explorer, boxer |
+
+### 🚓 Pick a side
+
+**On duty** · Clock in, check the police computer for wanted players, and store evidence. Officers also have access to player interactions, wanted cards, and blacklists.
+
+**With your faction** · Manage members, buy vehicles for the crew, and stock up on materials. Leave your gang’s tag around town and fight for control in gang wars and factory wars.
+
+**On the run** · Rob a bank, raid a warehouse, or steal a vehicle. Other targets include material supplies, cash transports, drug ships, and shipments of drugs, weapons, and black powder.
+
+<details>
+<summary><strong>🚗 Vehicles &amp; travel</strong></summary>
+
+Pick a ride at the dealership, tune it, and choose a paint color. Share the keys with a friend, turn up the radio, and keep an eye on the custom speedometer.
+
+Manage vehicles from your dashboard, park them in garages, or pick them up at the collection point. San Andreas also has vehicle licenses, fuel stations, toll roads, airports, caravans, and teleporters.
+
+</details>
+
+<details>
+<summary><strong>🏠 Life in San Andreas</strong></summary>
+
+Check into a hotel or buy a house and furnish it room by room. Adopt a pet, grow plants, join the garden club, or plan a wedding.
+
+Meet friends at a bar, grab a bite at a restaurant, or stop by a Sprunk machine. Around town you’ll find supermarkets, a library, pet shops, Ammu-Nation, adult shops, and strip clubs.
+
+</details>
+
+<details>
+<summary><strong>🏙️ Businesses &amp; public services</strong></summary>
+
+Run a company, haul freight, or work as a mechanic. Learn to drive at the driving school, join the fire department or rescue team, or cover breaking stories as a reporter.
+
+</details>
+
+<details>
+<summary><strong>🎒 Inventory &amp; combat</strong></summary>
+
+Manage your inventory, craft items, and open weapon boxes. Get a weapon license, practice at the shooting range, or try different fighting styles. Combat uses custom hitboxes.
+
+</details>
+
+<details>
+<summary><strong>🎣 Take the day off</strong></summary>
+
+Go fishing, dive off the coast, hit the gym, or try parachuting. Hunt for flags or challenge a friend in the Desert Eagle Arena or the Shooter Arena.
+
+Keep an eye out for the alligator. And if you’ve seen every corner of San Andreas, there’s always a flight to the moon. 🚀
+
+</details>
+
+<details>
+<summary><strong>🌍 Player interactions &amp; world</strong></summary>
+
+Show your ID, call a friend, check your mailbox, or bring a boombox to the party. Character animations give you more ways to interact with other players.
+
+The game world includes construction sites, safe zones, and a weather system. The gamemode also handles hospital stays, character death, and AFK status.
+
+</details>
+
+<details>
+<summary><strong>🖥️ Interface &amp; tutorial</strong></summary>
+
+Start with the introductory tutorial, choose your language, and use the help menu or map legend to find your way around. A custom HUD, scoreboard, player name tags, notifications, and breaking news keep you up to date.
+
+</details>
+
+<details>
+<summary><strong>🛡️ Server administration</strong></summary>
+
+Use the admin panel and commands to manage players, run events, and publish news. Staff also have access to the prison system and Superman mode.
+
+</details>
+
+---
+
+<a name="setup"></a>
+
+## ⚙️ Installation
 
 You’ll need an MTA:SA server, a MySQL database, and two MTA resources, `bone_attach` and `customblips`.
 
@@ -46,110 +152,17 @@ start RedfieldRoleplayRemastered
 
 Check the console for resource startup errors and MySQL connection failures. Join the server, register a test account, and reconnect to confirm that you can sign in and your progress persists.
 
-## Features
+---
 
-### Jobs and the economy
+<a name="gallery"></a>
 
-Players can earn money through 12 jobs, manage their funds at banks and ATMs, and trade on the player marketplace. The economy also includes a payday screen and a lottery.
-
-| Field | Jobs |
-| --- | --- |
-| Transport and delivery | Bus driver, taxi driver, pilot, pizza delivery driver, postal worker |
-| Sanitation and recycling | Garbage collector, ocean cleaner, scrapyard worker |
-| Agriculture and forestry | Farmer, lumberjack |
-| Exploration and sports | Cave explorer, boxer |
-
-### Gameplay and server systems
-
-<details>
-<summary><strong>Accounts and character progression</strong></summary>
-
-- Account registration, login, and persistent player data
-- Experience points, levels, and prestige
-- Quests, achievements, collectible cards, and hidden objects
-- Player statistics and leaderboards
-
-</details>
-
-<details>
-<summary><strong>Factions, policing, and crime</strong></summary>
-
-- Manage faction members, buy and manage vehicles, and store materials.
-- Tag territory and compete in gang wars and factory wars.
-- Go on police duty, use the police computer, and interact with players.
-- Manage wanted status, wanted cards, blacklists, and evidence storage.
-- Rob banks and warehouses, steal vehicles, and raid material supplies.
-- Take part in missions involving cash transports, drug shipments by land and sea, weapons, and black powder.
-- Hunt for flags.
-
-</details>
-
-<details>
-<summary><strong>Vehicles, travel, and housing</strong></summary>
-
-- Vehicle dealerships, licenses, a management panel, and shared keys
-- Tuning, paint colors, a custom speedometer, and in-car radio
-- Fuel stations, refueling, garages, and a vehicle collection point
-- Airports, caravans, tolls, and teleporters
-- Home ownership, property management, furniture, and hotels
-
-</details>
-
-<details>
-<summary><strong>Businesses, public services, and social life</strong></summary>
-
-- Company management, trucking services, mechanics, and driving school
-- Fire department, rescue team, and reporters
-- Restaurants, supermarkets, bars, and Sprunk vending machines
-- Ammu-Nation, pet shops, adult shops, and strip clubs
-- Library, garden club, and weddings
-
-</details>
-
-<details>
-<summary><strong>Inventory, combat, and recreation</strong></summary>
-
-- Inventory management, crafting, weapon boxes, pets, and planting
-- Weapon licenses, fighting styles, and custom hitboxes
-- Gym, shooting range, Desert Eagle Arena, and Shooter Arena
-- Fishing, diving, parachuting, and flights to the moon
-- Easter eggs featuring an alligator and Bigfoot
-
-</details>
-
-<details>
-<summary><strong>Player interactions and the game world</strong></summary>
-
-- Player identification, interactions, and character animations
-- Mobile phones, mailboxes, and boomboxes
-- Construction sites, safe zones, and weather
-- Hospitals, character death, and AFK status
-
-</details>
-
-<details>
-<summary><strong>Interface and onboarding</strong></summary>
-
-- Custom HUD, scoreboard, and player name tags
-- On-screen notifications and breaking news
-- Introduction, tutorial, help menu, map icon legend, and language settings
-
-</details>
-
-<details>
-<summary><strong>Server administration</strong></summary>
-
-- Admin panel and commands
-- Player, event, and news management
-- Prison system and Superman mode
-
-</details>
-
-## Screenshots
+## 📸 Screenshots
 
 [Watch the gameplay video on YouTube](https://youtu.be/PZLQRtp3rf8)
 
 <p align="center">
+  <img src="Screenshots/Screenshot_%201.png" width="48%" alt="Redfield Roleplay Remastered screenshot 1">
+  <img src="Screenshots/Screenshot_%202.png" width="48%" alt="Redfield Roleplay Remastered screenshot 2">
   <img src="Screenshots/Screenshot_%203.png" width="48%" alt="Redfield Roleplay Remastered screenshot 3">
   <img src="Screenshots/Screenshot_%204.png" width="48%" alt="Redfield Roleplay Remastered screenshot 4">
   <img src="Screenshots/Screenshot_%205.png" width="48%" alt="Redfield Roleplay Remastered screenshot 5">
@@ -157,7 +170,7 @@ Players can earn money through 12 jobs, manage their funds at banks and ATMs, an
 </p>
 
 <details>
-<summary><strong>Screenshots 7–24</strong></summary>
+<summary>📷 <strong>View 54 more screenshots</strong></summary>
 
 <p align="center">
   <img src="Screenshots/Screenshot_%207.png" width="48%" alt="Redfield Roleplay Remastered screenshot 7">
@@ -178,14 +191,6 @@ Players can earn money through 12 jobs, manage their funds at banks and ATMs, an
   <img src="Screenshots/Screenshot_%2022.png" width="48%" alt="Redfield Roleplay Remastered screenshot 22">
   <img src="Screenshots/Screenshot_%2023.png" width="48%" alt="Redfield Roleplay Remastered screenshot 23">
   <img src="Screenshots/Screenshot_%2024.png" width="48%" alt="Redfield Roleplay Remastered screenshot 24">
-</p>
-
-</details>
-
-<details>
-<summary><strong>Screenshots 25–42</strong></summary>
-
-<p align="center">
   <img src="Screenshots/Screenshot_%2025.png" width="48%" alt="Redfield Roleplay Remastered screenshot 25">
   <img src="Screenshots/Screenshot_%2026.png" width="48%" alt="Redfield Roleplay Remastered screenshot 26">
   <img src="Screenshots/Screenshot_%2027.png" width="48%" alt="Redfield Roleplay Remastered screenshot 27">
@@ -204,14 +209,6 @@ Players can earn money through 12 jobs, manage their funds at banks and ATMs, an
   <img src="Screenshots/Screenshot_%2040.png" width="48%" alt="Redfield Roleplay Remastered screenshot 40">
   <img src="Screenshots/Screenshot_%2041.png" width="48%" alt="Redfield Roleplay Remastered screenshot 41">
   <img src="Screenshots/Screenshot_%2042.png" width="48%" alt="Redfield Roleplay Remastered screenshot 42">
-</p>
-
-</details>
-
-<details>
-<summary><strong>Screenshots 43–60</strong></summary>
-
-<p align="center">
   <img src="Screenshots/Screenshot_%2043.png" width="48%" alt="Redfield Roleplay Remastered screenshot 43">
   <img src="Screenshots/Screenshot_%2044.png" width="48%" alt="Redfield Roleplay Remastered screenshot 44">
   <img src="Screenshots/Screenshot_%2045.png" width="48%" alt="Redfield Roleplay Remastered screenshot 45">
@@ -234,7 +231,9 @@ Players can earn money through 12 jobs, manage their funds at banks and ATMs, an
 
 </details>
 
-## Project statistics
+---
+
+## 📊 Project statistics
 
 | Metric | Count |
 | --- | ---: |
@@ -246,4 +245,6 @@ Players can earn money through 12 jobs, manage their funds at banks and ATMs, an
 | Comment lines | 1,548 |
 | Comment characters | 38,228 |
 
-[Back to top](#redfield-roleplay-remastered)
+<p align="center"><b>🌴 See you in San Andreas.</b></p>
+
+[↑ Back to top](#top)
